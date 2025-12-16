@@ -46,4 +46,5 @@ Volg de onderstaande stappen om het project lokaal te draaien.
 * **Player 1:** `W` (omhoog) en `S` (omlaag)
 * **Player 2:** `↑` (pijltje omhoog) en `↓` (pijltje omlaag)
 
-Veel speelplezier! 🎮
+Veel speelplezier!
+
